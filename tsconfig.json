@@ -2,6 +2,7 @@
   "compilerOptions": {
     "target": "es5",
     "lib": ["esnext", "dom"],
+    "types": ["react", "react-dom", "shallowequal"],
     "module": "esnext",
     "esModuleInterop": true,
     "moduleResolution": "node",
