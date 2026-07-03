@@ -1,6 +1,6 @@
 {
-  "name": "react-bmapgl",
-  "version": "1.0.3",
+  "name": "react-bmapgl-private",
+  "version": "1.0.0",
   "description": "基于百度地图JavaScript GL版API封装的React组件库",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -23,14 +23,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/huiyan-fe/react-bmapgl.git"
+    "url": "git+https://github.com/xiaoliu1990/react-bmapgl-private.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/huiyan-fe/react-bmapgl/issues"
+    "url": "https://github.com/xiaoliu1990/react-bmapgl-private/issues"
   },
-  "homepage": "https://github.com/huiyan-fe/react-bmapgl#readme",
+  "homepage": "https://github.com/xiaoliu1990/react-bmapgl-private#readme",
   "dependencies": {
     "mapvgl": "^1.0.0-beta.189",
     "shallowequal": "^1.1.0",
@@ -66,5 +66,8 @@
     "commitizen": {
       "path": "./node_modules/cz-conventional-changelog"
     }
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
